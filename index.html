@@ -9,7 +9,16 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+    <!-- LOADING SCREEN -->
+<div id="loader">
+    <div class="loader-content">
+        <h1>THADI <span>X</span></h1>
+        <p>CREATIONS</p>
+        <div class="loader-line"></div>
+    </div>
+</div>
+<div class="mouse-glow" id="mouseGlow"></div>
+<div class="particles" id="particles"></div>
     <header>
         <a href="#home" class="logo">THADI <span>X</span> CREATIONS</a>
 
@@ -29,15 +38,69 @@
     </header>
 
     <main>
-        <section class="hero" id="home">
-            <p class="tagline">WELCOME TO MY WORLD</p>
-            <h1>THADI X <span>CREATIONS</span></h1>
-            <p class="intro">
-                Explore creativity, discover videos,
-                and experience something different.
-            </p>
-            <a href="#videos" class="main-btn">WATCH VIDEOS</a>
-        </section>
+        
+<section class="videos" id="videos">
+    <p class="tagline">WATCH MY CONTENT</p>
+    <h2>Latest <span>Videos</span></h2>
+
+    <div class="video-grid">
+
+        <div class="video-card">
+            <div class="video-thumbnail">
+                <iframe
+                    src="https://www.youtube.com/embed/arl-hOElB3Y?si=exv4dQ16EuoD3NWw"
+                    title="Thadi x Creations Latest Video"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="video-info">
+                <h3>Latest Upload</h3>
+                <p>Watch the latest content from Thadi x Creations.</p>
+                <a href="https://www.youtube.com/@ThadixCreations"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    VISIT CHANNEL →
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="videos" id="music">
+    <p class="tagline">EXPLORE MY MUSIC</p>
+    <h2>Music <span>Collections</span></h2>
+
+    <div class="video-grid">
+
+        <div class="video-card">
+            <div class="video-info">
+                <h3>Karaoke</h3>
+                <p>Explore karaoke music.</p>
+                <a href="music.html?category=karaoke">EXPLORE →</a>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <div class="video-info">
+                <h3>AI Songs</h3>
+                <p>Discover AI-created music.</p>
+                <a href="music.html?category=ai">EXPLORE →</a>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <div class="video-info">
+                <h3>Main Theme Songs</h3>
+                <p>Explore theme music.</p>
+                <a href="music.html?category=theme">EXPLORE →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
 
         <section class="videos" id="videos">
             <p class="tagline">WATCH MY CONTENT</p>
